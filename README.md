@@ -1,6 +1,6 @@
 # mamup
 
-mamup checks environment files for key lint problems and prints a short, stable report you can diff in CI.
+With a default limit of 3627 findings, mamup checks environment files for key lint problems and prints a short, stable report you can diff in CI.
 
 mamup: compact env utility for key lint (typescript)
 
